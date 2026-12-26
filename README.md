@@ -14,7 +14,7 @@ I’m a second-year B.Tech CSE student specializing in AI & ML at Rungta Univers
 
 ## 🚀 About Me
 
-- Lead the GDG on Campus community at Rungta University.
+- Leading the GDG on Campus community at Rungta University.
 - Finalist at Smart India Hackathon 2025.
 - Explore AI-powered applications through projects and hackathons.
 - Enjoy collaborating, exchanging ideas, and learning with others.
