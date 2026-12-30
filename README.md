@@ -1,6 +1,6 @@
 # Hi, I'm Nitika Dewangan 👋
 
-I’m a second-year B.Tech CSE student specializing in AI & ML at Rungta University. I enjoy breaking down problems, experimenting with technology, and turning ideas into practical software.
+I’m a second-year B.Tech CSE student specializing in AI & ML at Rungta International Skills University. I enjoy breaking down problems, experimenting with technology, and turning ideas into practical software.
 
 <div align="center">
 
@@ -31,7 +31,7 @@ I’m a second-year B.Tech CSE student specializing in AI & ML at Rungta Univers
 
 A real-time platform for discovering global tech opportunities, with an AI career mentor. It brings together 1,500+ active hackathons, coding contests, innovation challenges, and tech internships from 25+ developer ecosystems.
 
-### [Multi-Agent Research Assistant](https://github.com/Nitika72/Multi-Agent-Research-Assistant)
+### [Multi-Agent Research Assistant](https://github.com/Nitika72/Multi-Agent-Research-Assistant-Project)
 
 An AI-powered research assistant that uses multiple agents to work through research tasks.
 
